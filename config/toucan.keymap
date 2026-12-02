@@ -267,7 +267,7 @@
         nav {
             display-name = "NAV";
             bindings = <
-&kp ESCAPE  &e_grave  &e_circon  &e_acute  &trans  &trans  &kp HOME  &kp PAGE_DOWN  &kp PAGE_UP  &kp END  &kp INS  &kp DELETE  &kp TAB  &trans  &trans  &trans  &trans  &trans  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &none  &kp ENTER  &kp LSHFT  &trans  &trans  &trans  &trans  &trans  &none  &kp LG(NUMBER_1)  &kp LG(NUMBER_2)  &kp LG(NUMBER_3)  &kp LG(NUMBER_4)  &kp RIGHT_SHIFT  &kp LEFT_GUI  &kp LEFT_CONTROL  &mo 2  &mo 1  &kp SPACE  &kp LEFT_ALT
+&kp ESCAPE  &e_grave  &e_circon  &e_acute  &e_trem  &o_acute  &kp HOME  &kp PAGE_DOWN  &kp PAGE_UP  &kp END  &kp INS  &kp DELETE  &kp TAB  &a_grave  &a_circon  &i_trem  &i_circon  &o_circon  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &none  &kp ENTER  &kp LSHFT  &u_circon  &u_grave  &c_cedille  &u_trem  &o_grave  &none  &kp LG(NUMBER_1)  &kp LG(NUMBER_2)  &kp LG(NUMBER_3)  &kp LG(NUMBER_4)  &kp RIGHT_SHIFT  &kp LEFT_GUI  &kp LEFT_CONTROL  &mo 2  &mo 1  &kp SPACE  &kp LEFT_ALT
             >;
         };
 
