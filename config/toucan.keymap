@@ -57,6 +57,201 @@
 
             label = "E_CIRCON";
         };
+
+        e_trem: e_trem {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp E>,
+                <&macro_wait_time 5>,
+                <&kp LS(SINGLE_QUOTE)>;
+
+            label = "E_TREM";
+        };
+
+        a_acute: a_acute {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp A>,
+                <&macro_wait_time 5>,
+                <&kp SINGLE_QUOTE>;
+
+            label = "A_ACUTE";
+        };
+
+        a_grave: a_grave {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp A>,
+                <&macro_wait_time 5>,
+                <&kp GRAVE>;
+
+            label = "A_GRAVE";
+        };
+
+        a_circon: a_circon {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp A>,
+                <&macro_wait_time 5>,
+                <&kp CARET>;
+
+            label = "A_CIRCON";
+        };
+
+        a_trem: a_trem {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp A>,
+                <&macro_wait_time 5>,
+                <&kp LS(SINGLE_QUOTE)>;
+
+            label = "A_TREM";
+        };
+
+        i_trem: i_trem {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp I>,
+                <&macro_wait_time 5>,
+                <&kp LS(SINGLE_QUOTE)>;
+
+            label = "I_TREM";
+        };
+
+        i_circon: i_circon {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp I>,
+                <&macro_wait_time 5>,
+                <&kp CARET>;
+
+            label = "I_CIRCON";
+        };
+
+        o_acute: o_acute {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp O>,
+                <&macro_wait_time 5>,
+                <&kp SINGLE_QUOTE>;
+
+            label = "O_ACUTE";
+        };
+
+        o_grave: o_grave {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp O>,
+                <&macro_wait_time 5>,
+                <&kp GRAVE>;
+
+            label = "O_GRAVE";
+        };
+
+        o_circon: o_circon {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp O>,
+                <&macro_wait_time 5>,
+                <&kp CARET>;
+
+            label = "O_CIRCON";
+        };
+
+        o_trem: o_trem {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp O>,
+                <&macro_wait_time 5>,
+                <&kp LS(SINGLE_QUOTE)>;
+
+            label = "O_TREM";
+        };
+
+        u_trem: u_trem {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp U>,
+                <&macro_wait_time 5>,
+                <&kp LS(SINGLE_QUOTE)>;
+
+            label = "U_TREM";
+        };
+
+        u_circon: u_circon {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp U>,
+                <&macro_wait_time 5>,
+                <&kp CARET>;
+
+            label = "U_CIRCON";
+        };
+
+        u_grave: u_grave {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp U>,
+                <&macro_wait_time 5>,
+                <&kp GRAVE>;
+
+            label = "U_GRAVE";
+        };
+
+        c_cedille: c_cedille {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings =
+                <&kp CAPSLOCK>,
+                <&macro_wait_time 5>,
+                <&kp C>,
+                <&macro_wait_time 5>,
+                <&kp COMMA>;
+
+            label = "C_CEDILLE";
+        };
     };
 
     keymap {
@@ -72,7 +267,7 @@
         nav {
             display-name = "NAV";
             bindings = <
-&kp ESCAPE  &e_grave  &e_circon  &e_acute  &trans  &trans  &kp HOME  &kp PAGE_DOWN  &kp PAGE_UP  &kp END  &kp INS  &kp DELETE  &trans  &trans  &trans  &trans  &trans  &trans  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &trans  &trans  &kp LSHFT  &trans  &trans  &trans  &trans  &trans  &trans  &kp LG(NUMBER_1)  &kp LG(NUMBER_2)  &kp LG(NUMBER_3)  &kp LG(NUMBER_4)  &kp RIGHT_SHIFT  &kp LEFT_GUI  &kp LEFT_CONTROL  &mo 2  &mo 1  &trans  &trans
+&kp ESCAPE  &e_grave  &e_circon  &e_acute  &trans  &trans  &kp HOME  &kp PAGE_DOWN  &kp PAGE_UP  &kp END  &kp INS  &kp DELETE  &kp TAB  &trans  &trans  &trans  &trans  &trans  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &none  &kp ENTER  &kp LSHFT  &trans  &trans  &trans  &trans  &trans  &none  &kp LG(NUMBER_1)  &kp LG(NUMBER_2)  &kp LG(NUMBER_3)  &kp LG(NUMBER_4)  &kp RIGHT_SHIFT  &kp LEFT_GUI  &kp LEFT_CONTROL  &mo 2  &mo 1  &kp SPACE  &kp LEFT_ALT
             >;
         };
 
@@ -86,7 +281,7 @@
         adj {
             display-name = "ADJ";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &studio_unlock  &trans  &trans  &trans  &trans  &trans  &kp C_VOLUME_UP  &kp K_MUTE  &trans  &trans  &trans  &trans  &bt BT_PRV  &trans  &trans  &trans  &trans  &trans  &kp C_VOLUME_DOWN  &trans  &trans  &trans  &trans  &bt BT_NXT  &trans  &trans  &mo 2  &mo 1  &trans  &trans
+&kp PRINTSCREEN  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &studio_unlock  &none  &none  &none  &none  &none  &kp C_VOLUME_UP  &kp K_MUTE  &none  &none  &none  &none  &bt BT_PRV  &none  &none  &none  &none  &none  &kp C_VOLUME_DOWN  &none  &none  &none  &none  &bt BT_NXT  &none  &none  &mo 2  &mo 1  &none  &none
             >;
         };
 
